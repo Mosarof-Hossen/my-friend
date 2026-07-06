@@ -1,0 +1,80 @@
+@media (max-width:768px){
+
+.card{
+    width:95%;
+    padding:70px 20px 30px;
+}
+
+.logo{
+    width:140px;
+    top:-65px;
+}
+
+.card h2{
+    font-size:18px;
+    line-height:30px;
+}
+
+.input-box{
+    height:60px;
+    padding:0 15px;
+}
+
+.input-box i{
+    font-size:22px;
+}
+
+.input-box input{
+    font-size:20px;
+}
+
+button{
+    width:100%;
+    height:60px;
+    font-size:20px;
+}
+
+
+
+}
+
+
+@media (max-width:480px){
+    body{
+        padding:0 30px;
+    }
+
+.card{
+    padding:80px 15px 25px;
+}
+
+.logo{
+    width:120px;
+    top:-55px;
+}
+
+.card h2{
+    font-size:17px;
+    line-height:25px;
+}
+
+.input-box{
+    height:52px;
+}
+
+.input-box i{
+    font-size:18px;
+}
+
+.input-box input{
+    font-size:16px;
+}
+
+button{
+    height:50px;
+    font-size:20px;
+}
+
+
+
+}
